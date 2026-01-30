@@ -1,0 +1,52 @@
+/* Page center */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+}
+
+/* Input box */
+input {
+  width: 300px;
+  padding: 10px;
+  font-size: 16px;
+  margin: 40px auto 0;
+  display: block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #007bff;
+}
+
+/* Suggestions container */
+.suggestions {
+  width: 300px;
+  margin: 0 auto;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-top: none;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Each suggestion item */
+.suggestion-item {
+  padding: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Hover effect */
+.suggestion-item:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+/* Last item border remove */
+.suggestion-item:last-child {
+  border-bottom: none;
+}
